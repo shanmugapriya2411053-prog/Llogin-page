@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Home Screen</title>
+</head>
+<body style="background-color: pink;">
+<h1 style="text-align: center;"> <center> RESPONSIVE CARDS CSS </center></h1>
+<div class ="container">
+<div>
+    <i class="fa-brands fa-instagram"></i>
+    <center><b>INSTAGRAM</b></center>
+    <p style="text-align:left;"> Instagram is a global social media platform for sharing photos, videos, and stories with followers </p>
+    <a href="https://www.instagram.com" target="_blank">
+    <button class="testbtn first-btn">Read More</button>
+    </a>
+</div>
+<div id="div1">
+    <i class="fa-brands fa-spotify"></i>
+    <center><b>SPOTIFY</b></center>
+    <p style="text-align:start;">Spotify is a digital music-streaming platform offering millions of songs, podcasts, and playlists from around the world.</p>
+    <a href="https://www.spotify.com" target="_blank">
+    <button class="testbtn">Read More</button>    
+    </a>
+</div>
+<div id="div2">
+    <i class="fa-brands fa-snapchat"></i>
+    <center><b>SNAPCHAT</b></center>
+    <p style="text-align:start;">Snapchat is a social media app where people share photos and short videos that disappear.It’s mainly used for quick messaging, fun filters, and staying connected with friends.</p>
+    <a href="https://www.snapchat.com" target="_blank">
+    <button class="testbtn">Read More</button>
+    </a>
+</div>
+</div>
+<style>
+.testbtn {
+  background-color:purple;
+  color:white ;
+  font-size: 14px;
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.first-btn {
+  margin-top: 12px;   
+}
+
+
+.testbtn:hover {
+  background-color: bisque;
+}
+.container {
+  display: flex;
+  flex-direction: row;
+  background-color:plum ;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+.container div
+{ 
+  border-radius: 24px;
+  border: 2.5px solid #0c0c0c;
+  padding: 30px; 
+  width: 300px;
+  height: 350; 
+  margin: 20px; 
+  text-align: center;
+}
+.container div1
+{
+  border-radius: 25px;
+  border: 2.5px solid #0c0c0c;
+  padding: 30px; 
+  width: 300px;
+  height: auto;  
+  margin: 20px;
+}
+.container div2
+{
+  border-radius: 25px;
+   border: 2.5px solid #0c0c0c;
+  padding: 30px; 
+  width: 300px;
+  height: auto;  
+  margin: 20px;
+}
+.icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+.fa-instagram
+{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.fa-spotify
+{
+    font-size: 40px;
+    margin-bottom: 20px;
+    color:#25D366 ;
+}
+.fa-snapchat
+{
+    
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: yellow;
+}
+</style>
+</body>
+</html>
